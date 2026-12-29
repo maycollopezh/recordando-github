@@ -1,0 +1,16 @@
+body{
+    background-color: #ffa2a2;
+    text-align: center;
+}
+
+.primera-clase{
+    color: #eaff4d;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#primer-id{
+    color: #4dff4d;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
